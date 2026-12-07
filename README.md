@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./a.gif" alt="Rukia" />
+  <img src="./a2.gif" alt="Rukia" />
 </p>
